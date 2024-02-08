@@ -1,1 +1,9 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+[Analyseren ](https://github.com/Khdulkadir/connect-your-tribe-profile-card/wiki/1.-Analyseren)
+
+[Ontwerpen](https://github.com/Khdulkadir/connect-your-tribe-profile-card/wiki/2.-Ontwerpen)
+
+[Bouwen](https://github.com/Khdulkadir/connect-your-tribe-profile-card/wiki/3.-Bouwen)
+
+[Integreren](https://github.com/Khdulkadir/connect-your-tribe-profile-card/wiki/4.-Integreren)
+
+[Testen](https://github.com/Khdulkadir/connect-your-tribe-profile-card/wiki/5.-Testen)
